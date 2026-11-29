@@ -1,0 +1,169 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Bleached His Hands",
+   "description": "In 1847, Ignaz Semmelweis discovered handwashing in chlorine saved mothers' lives at Vienna General Hospital.\n\nSources:\n- Semmelweis, I. (1861). Etiology, Concept and Prophylaxis of Childbed Fever.\n- Carter, K. C. (1983). Childbed Fever: A Scientific Biography of Ignaz Semmelweis.",
+   "tags": [
+    "history",
+    "medicalhistory",
+    "science",
+    "vienna",
+    "semmelweis"
+   ],
+   "script_lines": [
+    "In 1847, a Hungarian doctor forced his entire staff to scrub their hands in harsh lime bleach before touching maternity patients.",
+    "Ignaz Semmelweis was trying to solve why twice as many mothers died in the doctor-run ward than the midwife-run ward.",
+    "Senior physicians mocked the ritual, snorting, \"Doctors are gentlemen, and a gentleman's hands are always clean!\"",
+    "Semmelweis stood firm, replying, \"The smell of the autopsy room is still on your fingers.\"",
+    "For weeks, angry surgeons complained of cracked skin while the mortality rate ticked steadily upward in surrounding cities.",
+    "But inside Semmelweis's ward, maternal deaths plummeted from eighteen percent to under two percent in just one month.",
+    "Cadaverous particles transferred on unwashed hands were acting like invisible poison passed directly from scalpel to patient.",
+    "And the deadly hospital mystery subsided simply because one stubborn man made doctors scrub their hands in lime bleach."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "MATERNITY WARD MYSTERY",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "18% TO 1.2% DEATH RATE",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "AFTER CHLORINE SCRUBBING",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Pocket Watch That Navigated Oceans",
+   "description": "John Harrison spent decades building the H4 chronometer, solving the longitude problem in 1761.\n\nSources:\n- Sobel, D. (1995). Longitude: The True Story of a Lone Genius Who Solved the Greatest Scientific Problem of His Time.\n- Royal Museums Greenwich Historical Archives.",
+   "tags": [
+    "history",
+    "navigation",
+    "clocks",
+    "longitude",
+    "maritime"
+   ],
+   "script_lines": [
+    "In 1761, an uneducated carpenter claimed a tiny silver pocket watch could guide a British warship across the Atlantic.",
+    "John Harrison spent five decades building sea clocks to win the government's twenty thousand pound longitude prize.",
+    "Royal astronomers mocked his compact invention, insisting, \"True navigation belongs to celestial stars, not clockwork toys!\"",
+    "Harrison handed over the pocket watch, murmuring, \"My clock does not care about cloudy skies.\"",
+    "Violent Atlantic storms smashed conventional pendulums, while skeptics bet the delicate gears would fail within days.",
+    "Yet after five thousand miles at sea, Harrison's watch was off by only five seconds, beating every astronomer's map.",
+    "Bimetallic strips inside compensated for temperature shifts, working like a thermostat to keep time as steady as a heartbeat.",
+    "Proving that global ocean travel was unlocked not by staring at stars, but by one carpenter's pocket watch."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1761",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE LONGITUDE PRIZE",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "5 SECONDS OFF / 81 DAYS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "H4 MARINE CHRONOMETER",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Burnt Stove Miracle",
+   "description": "In 1839, Charles Goodyear accidentally dropped sulfur-treated rubber onto a hot stove, inventing vulcanization.\n\nSources:\n- Goodyear, C. (1855). Gum-Elastic and Its Varieties.\n- Slack, C. (2002). Noble Obsession: Charles Goodyear and the Purpose of Life.",
+   "tags": [
+    "history",
+    "invention",
+    "science",
+    "rubber",
+    "chemistry"
+   ],
+   "script_lines": [
+    "In 1839, an impoverished inventor accidentally dropped a chunk of sticky rubber mixed with sulfur onto a piping hot stove.",
+    "Charles Goodyear had spent five penniless years trying to stop raw rubber from melting into foul sludge every summer.",
+    "Spectators laughed at his scorched mess, calling out, \"You just burned your last cent on ruined soup!\"",
+    "Goodyear scraped the charred mass off the stove and replied, \"It is not ruined, it is transformed.\"",
+    "Skeptical investors walked away as winter set in, assuming heat would always turn rubber into useless glue.",
+    "But the burned patch remained tough, flexible, and completely weatherproof even when left in freezing snow overnight.",
+    "High heat had fused sulfur bridges between polymer chains, turning weak liquid strands into a solid elastic mesh like chainmail.",
+    "Accidentally founding the modern rubber industry all because a broke dreamer dropped sulfur rubber onto a hot stove."
+   ],
+   "cards": [
+    {
+     "text": "MASSACHUSETTS, 1839",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "VULCANIZATION ACCIDENT",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "DURABLE RUBBER BORN",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "HEAT & SULFUR CURE",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
