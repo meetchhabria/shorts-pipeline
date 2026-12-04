@@ -1,0 +1,259 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Was Mocked for Washing His Hands",
+   "description": "In 1847, Dr. Ignaz Semmelweis discovered that washing hands with chlorinated lime saved mothers' lives, changing medicine forever. Sources: History of Childbed Fever, Vienna General Hospital records (1847).",
+   "tags": [
+    "history",
+    "medicalhistory",
+    "science",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1847, a Hungarian doctor ordered his entire hospital staff to wash their hands, and his colleagues thought he was completely insane.",
+    "Ignaz Semmelweis noticed mothers in the doctors' maternity ward died at triple the rate of those delivered by midwives next door.",
+    "Senior doctors mocked his theory, declaring, 'Gentlemen\u2019s hands are inherently clean!'",
+    "Semmelweis stubbornly replied, 'Wash them in chlorinated lime water or step away from my patients.'",
+    "Staff resisted at first, but when the washing routine was enforced, maternal mortality plummeted from eighteen percent down to under two percent.",
+    "He had discovered doctors were carrying invisible cadaverous particles from autopsies, transferring microscopic contaminants like invisible soot on dry fingers.",
+    "His stubborn insistence on simple hand hygiene transformed modern medicine forever, starting with one simple bowl of lime water."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CHLORINATED LIME WASH",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "\"GENTLEMEN ARE CLEAN\"",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "FACULTY REJECTION",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "18% TO UNDER 2%",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DEATH RATE DROPS",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "HAND HYGIENE BORN",
+     "from": "L6",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "SAVING MILLIONS",
+     "from": "L6",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Army Doctor Who Digested Meat on a String",
+   "description": "In 1825, Dr. William Beaumont conducted pioneering digestive research through an open hole in Alexis St. Martin's stomach. Sources: Experiments and Observations on the Gastric Juice (Beaumont, 1833).",
+   "tags": [
+    "history",
+    "biology",
+    "weirdhistory",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1825, an army doctor began dangling pieces of raw meat on silk strings directly into a hole in a living man's stomach.",
+    "Alexis St. Martin had survived a gunshot blast that healed awkwardly, leaving a permanent window straight into his stomach.",
+    "Traditional physicians scoffed at the experiment, arguing, 'The human gut grinds food mechanically like a mill, it doesn't dissolve it!'",
+    "Dr. William Beaumont replied, 'Then explain why this raw beef completely vanishes after four hours inside.'",
+    "For years, Beaumont lowered bits of food on threads into the opening, pulling them out at timed intervals to measure the loss.",
+    "He proved digestion was a chemical bath of hydrochloric acid, dissolving food like a vat of liquid fire at ninety-eight degrees Fahrenheit.",
+    "He fundamentally rewritten human physiology, all by treating a healing gunshot wound as a living laboratory."
+   ],
+   "cards": [
+    {
+     "text": "MACKINAC ISLAND, 1825",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "MEAT ON A STRING",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "\"STOMACH IS A MILL\"",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "OLD MEDICAL THEORY",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "HYDROCHLORIC ACID",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "98\u00b0F DIGESTION BATES",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "CHEMICAL DIGESTION",
+     "from": "L6",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "PHYSIOLOGY REWRITTEN",
+     "from": "L6",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Dead Frog Argument That Built the Battery",
+   "description": "How a fierce scientific feud between Luigi Galvani and Alessandro Volta over twitching frog legs led to the invention of the battery in 1800. Sources: Philosophical Transactions of the Royal Society (Volta, 1800).",
+   "tags": [
+    "history",
+    "physics",
+    "invention",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1791, an Italian scientist attached a dead frog leg to a brass hook and accidentally sparked a war over electricity.",
+    "Luigi Galvani saw the muscle twitch when touching an iron railing and claimed he had unlocked mystical animal electricity.",
+    "Physicist Alessandro Volta scoffed at the claim, stating, 'The spark isn't inside your frog, it's coming from your two different metal probes!'",
+    "Galvani stubbornly argued back, 'The organic nerve itself holds the electrical fluid.'",
+    "To prove him dead wrong, Volta stacked pairs of copper and zinc discs separated by salt-soaked cardboard, leaving animals out entirely.",
+    "His stack generated a continuous current of continuous energy, creating the world's first chemical battery producing around one point one volts per cell.",
+    "Volta\u2019s attempt to prove Galvani wrong gave birth to the battery power that runs our modern world."
+   ],
+   "cards": [
+    {
+     "text": "BOLOGNA, 1791",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "FROG LEG TWITCH",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "\"IT'S THE METALS!\"",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "VOLTA VS GALVANI",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "VOLTAIC PILE, 1800",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "FIRST BATTERY: 1.1V",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "MODERN POWER BORN",
+     "from": "L6",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CHEMICAL ELECTRICITY",
+     "from": "L6",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
