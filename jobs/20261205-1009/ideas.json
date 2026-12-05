@@ -1,0 +1,166 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Made Surgeons Bleach Their Hands (Vienna, 1847)",
+   "description": "In 1847, Dr. Ignaz Semmelweis realized doctor hand hygiene directly impacted maternity ward survival rates at Vienna General Hospital. Source: Carter, K. C. (1983), 'Childbed Fever: A Historical Account'.",
+   "tags": [
+    "history",
+    "medicalhistory",
+    "science",
+    "facts",
+    "shortshistory"
+   ],
+   "script_lines": [
+    "In 1847, a young doctor forced every surgeon entering Vienna General Hospital to soak their hands in foul chlorine bleach before touching a patient.",
+    "Ignaz Semmelweis noticed mothers in the doctors' ward died five times more often than those cared for by midwives who never handled corpses.",
+    "Senior physicians mocked him, insisting that gentlemen's hands were inherently clean and mysterious bad air was the true killer.",
+    "Semmelweis stood by the basin, repeating, \"Scrub until the odor vanishes.\"",
+    "Doctors complained about raw skin, but within months, ward mortality dropped from nearly eighteen percent down to under two percent.",
+    "Invisible particles were clinging to skin like sticky soot, and chlorine destroyed them long before germ theory explained why.",
+    "And it all began when one stubborn Hungarian forced proud surgeons to soak their hands in bleach."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE BLEACH MANDATE",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "\"GENTLEMEN ARE CLEAN\"",
+     "from": "L2",
+     "to": "L4",
+     "y": 0.15,
+     "size": 90,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DEATHS DROP 18% TO 2%",
+     "from": "L4",
+     "to": "L6",
+     "y": 0.15,
+     "size": 90,
+     "color": "#ffd400"
+    }
+   ]
+  },
+  {
+   "title": "The Army Doctor Who Dangled Meat into a Stomach (1825)",
+   "description": "Dr. William Beaumont used an unhealed stomach fistula on Alexis St. Martin to discover how human digestion chemically works. Source: Myer, J. S. (1912), 'Life and Letters of Dr. William Beaumont'.",
+   "tags": [
+    "history",
+    "sciencehistory",
+    "biology",
+    "weirdhistory",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1825, an army surgeon dangled a piece of raw salted beef on a silk thread directly into a living man's open stomach hole.",
+    "Trapper Alexis St. Martin survived a shotgun blast, but his stomach healed open to the air on a remote Michigan island.",
+    "Rival doctors laughed at the experiment, claiming the stomach was just a mechanical millstone that ground food up by thrashing around.",
+    "Doctor William Beaumont simply replied, \"The string will show the truth.\"",
+    "Hours later, Beaumont pulled the thread out; the meat was entirely dissolved into liquid, with zero physical grinding required.",
+    "Gastric acid breaks down protein chemically like hot water melting sugar, proving digestion is pure chemistry rather than mechanical churning.",
+    "All discovered because one doctor lowered dinner straight into an open stomach hole."
+   ],
+   "cards": [
+    {
+     "text": "MACKINAC ISLAND, 1825",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "MEAT ON A STRING",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "THE STOMACH MILLSTONE",
+     "from": "L2",
+     "to": "L4",
+     "y": 0.15,
+     "size": 90,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DISSOLVED IN 4 HOURS",
+     "from": "L4",
+     "to": "L6",
+     "y": 0.15,
+     "size": 90,
+     "color": "#ffd400"
+    }
+   ]
+  },
+  {
+   "title": "The 8-Day Bet That Changed Astronomy (Prague, 1600)",
+   "description": "Johannes Kepler spent eight years analyzing Tycho Brahe's data on Mars, discovering planetary orbits are elliptical. Source: Voelkel, J. R. (2001), 'The Composition of Kepler's Astronomia Nova'.",
+   "tags": [
+    "spacehistory",
+    "astronomy",
+    "history",
+    "kepler",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1600, a destitute mathematician bragged he could solve the orbit of Mars in eight days using a deceased nobleman's brass stargazing tools.",
+    "Johannes Kepler inherited astronomical measurements from Tycho Brahe inside a Prague castle, aiming to prove circular planetary orbits once and for all.",
+    "Scholars insisted that God only created perfect circles, calling any alternate shape blasphemous nonsense.",
+    "Kepler stubbornly muttered, \"Eight arc-minutes of error cannot be ignored.\"",
+    "The eight days stretched into eight painful years of calculations until Kepler abandoned circles completely to try an oval shape.",
+    "Planets speed up near the sun like a marble speeding down a sloped bowl, following an elliptical path with exact mathematical precision.",
+    "Changing astronomy forever, all because he refused to ignore eight tiny arc-minutes of error."
+   ],
+   "cards": [
+    {
+     "text": "PRAGUE, 1600",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE 8-DAY MARS BET",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "8 ARC-MINUTES OFF",
+     "from": "L3",
+     "to": "L5",
+     "y": 0.15,
+     "size": 90,
+     "color": "#ffd400"
+    },
+    {
+     "text": "ELLIPTICAL ORBITS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 90,
+     "color": "#ffd400"
+    }
+   ]
+  }
+ ]
+}
