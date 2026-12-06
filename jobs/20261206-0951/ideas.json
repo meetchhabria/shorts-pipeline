@@ -1,0 +1,169 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Was Mocked For Washing His Hands",
+   "description": "In 1847, Ignaz Semmelweis discovered that doctors were spreading childbed fever in Vienna hospitals, but his colleagues refused to believe him.\n\nSources:\n- Loudon, I. (2000). The Tragedy of Childbed Fever.\n- Semmelweis, I. (1861). The Etiology, Concept, and Prophylaxis of Childbed Fever.",
+   "tags": [
+    "history",
+    "medicalhistory",
+    "vienna",
+    "science",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1847, a Hungarian doctor made his colleagues scrub their hands in harsh chlorine before touching patients.",
+    "Ignaz Semmelweis realized mother mortality was far higher in doctor-led wards than midwife-led wards.",
+    "His chief supervisor scoffed, \"Gentlemen are clean, and invisible poisons on hands are impossible.\"",
+    "Semmelweis snapped back, \"Scrub until your skin stings anyway.\"",
+    "Staff complained bitterly about the raw smell, insisting the tedious washing was a complete waste of time.",
+    "Then the death rate in his ward plunged by over eighty percent, terrifying the skeptics.",
+    "He had trapped microscopic germs decades before germ theory, like wiping invisible oil off a windshield.",
+    "Yet the hospital rejected his findings, and doctors went right back to skipping the soap."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CHLORINE WASHING",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "DEATHS PLUNGE 80%",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "VIENNA GENERAL HOSPITAL",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "How Dirty Dishes Saved Millions of Lives",
+   "description": "Alexander Fleming returned from vacation in 1928 to find mold in his lab\u2014leading to the accidental discovery of penicillin.\n\nSources:\n- Macfarlane, G. (1984). Alexander Fleming: The Man and the Myth.\n- Diggins, F. (1999). The true history of penicillin.",
+   "tags": [
+    "history",
+    "science",
+    "penicillin",
+    "alexanderfleming",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1928, a messy Scottish scientist refused to throw away a plate of ruined, moldy trash.",
+    "Alexander Fleming returned to his dusty London lab to find bacteria dishes left unwashed near an open window.",
+    "His assistant sighed and remarked, \"Another week of work ruined by simple household filth.\"",
+    "Fleming peered closer and muttered, \"That is very strange.\"",
+    "At first, it just looked like common green bread mold contaminating a valuable specimen.",
+    "But under his lens, a clear zone of dead bacteria surrounded the mold like a moat around a castle.",
+    "Penicillium mold was secreting a compound that destroyed cell walls, wiping out millions of microbes instantly.",
+    "Modern medicine changed forever, all because one scientist refused to clear away his dirty dishes."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1928",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "ST. MARY'S HOSPITAL",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "MILLIONS KILLED",
+     "from": "L6",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DISCOVERY OF PENICILLIN",
+     "from": "L6",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "Measuring the Earth With a Wooden Stick",
+   "description": "Around 240 BC, Eratosthenes calculated the Earth's circumference using shadow angles in Egypt.\n\nSources:\n- Duty, C. (2008). Eratosthenes' Measurement of the Earth.\n- Nicastro, N. (2008). Circumference: Eratosthenes and the Ancient Quest to Measure the Globe.",
+   "tags": [
+    "history",
+    "ancientgreece",
+    "math",
+    "science",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 240 BC, a Greek librarian calculated the exact size of the Earth using a single stick in the dirt.",
+    "Eratosthenes read that on the summer solstice, a vertical well in Syene cast zero shadow at noon.",
+    "A local critic scoffed, \"The sun is small and close, so shadow angles prove nothing!\"",
+    "Eratosthenes insisted, \"The sun is colossal, so its light rays arrive completely parallel.\"",
+    "Critics mocked him for trying to measure an entire planet with simple shadows and hired pacing runners.",
+    "But his shadow angle in Alexandria measured seven point two degrees, making the math undeniable.",
+    "That angle was exactly one-fiftieth of a circle, like measuring one slice of a forty-thousand-kilometer pie.",
+    "He pinpointed Earth's size within two percent, all by staring at a shadow cast by a stick."
+   ],
+   "cards": [
+    {
+     "text": "ALEXANDRIA, 240 BC",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "STICK IN THE DIRT",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "40,000 KM PIE",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "EARTH CIRCUMFERENCE",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
