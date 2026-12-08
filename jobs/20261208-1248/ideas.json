@@ -1,0 +1,169 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Bleached His Hands (Vienna, 1847)",
+   "description": "In 1847, Dr. Ignaz Semmelweis discovered that washing hands with chlorine solution drastically reduced maternity ward mortality at Vienna General Hospital.\n\nSources:\n- Carter, K. C. (1983). Childbed Fever: A Scientific Biography of Ignaz Semmelweis.\n- World Health Organization Historical Archives on Infection Control.",
+   "tags": [
+    "history",
+    "medicalhistory",
+    "semmelweis",
+    "science history",
+    "vienna"
+   ],
+   "script_lines": [
+    "In 1847, a doctor forced his entire hospital team to scrub their hands in harsh chlorine bleach before touching a single patient.",
+    "Dr. Ignaz Semmelweis stood in Vienna General Hospital, desperate to explain why twice as many mothers died in the doctors' ward than the midwives' clinic.",
+    "Senior physicians mocked the basin, snorting, \"Gentlemen are clean, doctor, and soap is for dishwashers!\"",
+    "Semmelweis blocked the doorway and replied, \"Scrub them raw, or step outside.\"",
+    "At first, doctors grumbled about stinging skin, claiming the smell of lime was pure madness.",
+    "Then the numbers dropped: ward mortality fell from eighteen percent down to under two percent in just weeks.",
+    "He had discovered microscopic contaminants decades before germ theory\u2014like wiping sticky oil off gears before assembling a precise clock.",
+    "Yet angry colleagues rejected his proof, refusing to believe that washing hands in chlorine bleach could save thousands."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "GENERAL HOSPITAL",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "18% TO 1.2% DEATHS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CHLORINE HANDWASHING",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Inventor's Toxic Press Conference (New York, 1924)",
+   "description": "In October 1924, inventor Thomas Midgley Jr. held a press conference poured tetraethyl lead fuel over his hands to calm public health fears, secretly suffering from lead poisoning shortly after.\n\nSources:\n- Kitman, J. L. (2000). The Secret History of Lead. The Nation.\n- Kovarik, W. (2005). Ethyl-ed: Ethical Problems and the History of Leaded Gasoline.",
+   "tags": [
+    "history",
+    "inventions",
+    "science",
+    "leaded gas",
+    "1920s"
+   ],
+   "script_lines": [
+    "In 1924, an inventor poured toxic leaded gasoline directly over his hands to prove his chemical creation was harmless.",
+    "Thomas Midgley Jr. stood in a Manhattan hotel room, defending General Motors' anti-knock fuel additive after production plant workers grew mysteriously ill.",
+    "A skeptical reporter scoffed, \"If it is safe, why are your own technicians breaking down?\"",
+    "Midgley cupped the liquid, inhaled it for sixty seconds, and replied, \"I risk nothing at all.\"",
+    "Investors applauded the demonstration as stock prices soared, assuming the danger was pure myth.",
+    "But days later, Midgley quietly collapsed in private, suffering from severe lead poisoning that required months of secret bed rest.",
+    "His fuel contained two grams of lead per gallon\u2014a heavy metal that coats brain tissue like wet grease clogging a drainpipe.",
+    "Yet global sales exploded for decades, all because an inventor poured toxic leaded gasoline directly over his hands."
+   ],
+   "cards": [
+    {
+     "text": "NEW YORK, 1924",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "PRESS CONFERENCE",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "2 GRAMS LEAD / GAL",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "TETRAETHYL LEAD FUEL",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Carpenter Who Beat the Stars (London, 1761)",
+   "description": "In 1761, self-taught English carpenter John Harrison presented his H4 sea watch to the Board of Longitude, solving the global navigation crisis.\n\nSources:\n- Sobel, D. (1995). Longitude: The True Story of a Lone Genius Who Solved the Greatest Scientific Problem of His Time.\n- Royal Observatory Greenwich Archives.",
+   "tags": [
+    "history",
+    "clockmaking",
+    "navigation",
+    "john harrison",
+    "innovations"
+   ],
+   "script_lines": [
+    "In 1761, a self-taught carpenter unveiled a giant pocket watch that solved navigation's greatest mystery.",
+    "John Harrison stood before the London Board of Longitude, claiming the twenty thousand pound prize for keeping true time at sea.",
+    "Astronomer Royal Nevil Maskelyne mocked the device, declaring, \"Clocks drift on rolling waves; only the moon can guide a ship!\"",
+    "Harrison tapped his polished brass watch and replied, \"My machine does not care about the moon.\"",
+    "Across an eighty-one day Atlantic voyage, violent storms knocked traditional pendulum clocks completely offline.",
+    "When the ship reached Jamaica, Harrison's watch had lost just five seconds, easily beating every astronomer's calculation.",
+    "Its temperature-compensated balance spring kept time accurate to three seconds a month, like a thermos preserving heat in deep winter.",
+    "Yet skeptical academics delayed his payout, terrified that a giant pocket watch had outsmarted the stars."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1761",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "BOARD OF LONGITUDE",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "LOST 5 SECONDS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "81-DAY OCEAN TRIAL",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
