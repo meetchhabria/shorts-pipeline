@@ -1,0 +1,169 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Was Mocked For Washing Hands",
+   "description": "In 1847, Ignaz Semmelweis discovered that handwashing with chlorinated lime could save lives at Vienna General Hospital, despite heavy resistance from medical peers.\n\nSources:\n- Semmelweis, I. (1861). The Etiology, Concept, and Prophylaxis of Childbed Fever.\n- Loudon, I. (2000). The Tragedy of Childbed Fever.",
+   "tags": [
+    "history",
+    "medicalhistory",
+    "semmelweis",
+    "science",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1847, a young doctor forced every physician on his ward to scrub their hands in harsh lime bleach before touching a patient.",
+    "Ignaz Semmelweis noticed that mothers in the maternity ward were dying at triple the rate of those attended by midwives.",
+    "Senior physicians mocked him, calling the smelly washing routine a useless waste of time that ruined expensive sleeves.",
+    "Semmelweis stood firmly by the washbasin and insisted that unseen particles from autopsies were killing vulnerable women.",
+    "For weeks, skeptical doctors scoffed while scrubbing, expecting zero results from the bizarre daily ritual.",
+    "But within months, mortality on his medical ward plummeted from eighteen percent down to under two percent.",
+    "Removing invisible cadaver particles worked like washing sticky syrup off dirty hands before baking fresh bread.",
+    "That is why a young doctor forced every physician on his ward to scrub their hands in harsh lime bleach before touching a patient."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "VIENNA GENERAL HOSPITAL",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "18% TO <2% MORTALITY",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CHLORINATED LIME WASH",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Carpenter Who Beat The Royal Astronomer",
+   "description": "In 1761, John Harrison proved that a mechanical pocket watch (H4) could solve the famous longitude problem, outperforming traditional astronomical methods.\n\nSources:\n- Sobel, D. (1995). Longitude: The True Story of a Lone Genius Who Solved the Greatest Scientific Problem of His Time.\n- National Maritime Museum Archives.",
+   "tags": [
+    "history",
+    "longitude",
+    "johnharrison",
+    "invention",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1761, a self-taught carpenter claimed a ticking pocket watch could solve sea navigation where top astronomers had failed for centuries.",
+    "The British government offered twenty thousand pounds to anyone who could accurately pinpoint a ship's position far out at sea.",
+    "The Astronomer Royal scoffed, insisting only complex mathematical moon charts could map position across the ocean.",
+    "John Harrison held up his shiny chronometer and insisted pure mechanical precision would outperform the entire night sky.",
+    "On an eighty-one day voyage across the stormy Atlantic to Jamaica, skeptics bet the brass gears would fail.",
+    "When the ship made landfall, Harrison's watch was off by just five seconds, outperforming every star chart known to science.",
+    "Keeping time accurate to one-tenth of a second per day acted like a tiny portable clock tower locked in a pocket.",
+    "And that is how a self-taught carpenter proved a ticking pocket watch could solve sea navigation where top astronomers had failed for centuries."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1761",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE LONGITUDE PROBLEM",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "OFF BY ONLY 5 SECONDS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "AFTER 81 DAYS AT SEA",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The First Clinical Trial That Cured Scurvy",
+   "description": "In 1747, Dr. James Lind conducted one of the first controlled clinical trials in medical history aboard HMS Salisbury, discovering that citrus fruits cured scurvy.\n\nSources:\n- Lind, J. (1753). A Treatise of the Scurvy.\n- Baron, J. H. (2009). Sailors' scurvy before and after James Lind.",
+   "tags": [
+    "history",
+    "jameslind",
+    "scurvy",
+    "medicalhistory",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1747, a navy surgeon divided twelve weak sailors into six pairs and fed two of them fresh lemons and oranges.",
+    "Scurvy was crippling British warships, and no medical expert understood why healthy crewmen suddenly lost their strength at sea.",
+    "Senior officers laughed at the fruit diet, preferring traditional treatments like vinegar, seawater, or diluted sulfuric acid.",
+    "James Lind ignored their scoffs and carefully logged each pair's daily progress inside his quiet cabin journal.",
+    "For five days, the men drinking seawater and acid grew weaker while skeptics mocked the fruity experiment.",
+    "But by day six, the two citrus-fed sailors had fully recovered and were helping nurse the rest of the crew.",
+    "The fruit provided fifty milligrams of vitamin C daily, acting like fresh fuel refilling a completely drained battery.",
+    "Which is why a navy surgeon had divided twelve weak sailors into six pairs and fed two of them fresh lemons and oranges."
+   ],
+   "cards": [
+    {
+     "text": "AT SEA, 1747",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "HMS SALISBURY",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "RECOVERED IN 6 DAYS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "FIRST CLINICAL TRIAL",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
