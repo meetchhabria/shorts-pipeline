@@ -1,0 +1,169 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Was Fired for Washing His Hands",
+   "description": "In 1847, Ignaz Semmelweis discovered that dirty hands were killing hospital patients, but his colleagues refused to believe him.\n\nSources:\n- Carter, K. Codell. 'Childbed Fever: A Scientific Biography of Ignaz Semmelweis.'\n- World Health Organization Historical Archives.",
+   "tags": [
+    "history",
+    "science",
+    "medicine",
+    "education",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1847, an obscure doctor forced surgeons to scrub their hands in harsh lime bleach, instantly driving hospital death rates down.",
+    "Ignaz Semmelweis was trying to figure out why Ward One, run by doctors, had triple the mortality of Ward Two, run by midwives.",
+    "Senior physician Johann Klein scoffed, \"Purification is unnecessary, fever is caused by bad air.\"",
+    "Semmelweis held up a basin of chlorinated lime water and insisted, \"Invisible particles on your fingers are killing these mothers.\"",
+    "Doctors resisted the scrubbing ritual for months, calling the chemical burns on their skin an insult to their gentlemen's hands.",
+    "But when Semmelweis made every student wash before examinations, mortality in Ward One plummeted from eighteen percent down to just one.",
+    "Chlorine destroyed invisible organic pathogens decades before germ theory, acting like a chemical firewall on human skin.",
+    "Yet despite the math, skeptics pushed him out, proving how hard it was to make doctors wash their hands in bleach."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE BLEACH MANDATE",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "18% TO 1% MORTALITY",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "VIENNA GENERAL HOSPITAL",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Carpenter's Watch That Beat the Stars",
+   "description": "Astronomers insisted only the moon could navigate the seas, until John Harrison built a pocket watch that proved them wrong.\n\nSources:\n- Sobel, Dava. 'Longitude: The True Story of a Lone Genius Who Solved the Greatest Scientific Problem of His Time.'\n- Royal Observatory Greenwich Archives.",
+   "tags": [
+    "history",
+    "navigation",
+    "invention",
+    "clocks",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1761, a self-taught carpenter claimed a pocket watch could steer ships better than all the stars in the sky.",
+    "John Harrison stood before the Board of Longitude to solve a crisis that had destroyed entire naval fleets.",
+    "Astronomer Nevil Maskelyne mocked the device, declaring, \"No mechanical clock can handle the sea; only the moon gives true time.\"",
+    "Harrison tapped his watch, H4, and replied, \"My balance wheel does not care about ocean storms.\"",
+    "Skeptics spent hours measuring lunar angles on a rocky voyage, while Harrison's watch simply ticked inside a cushioned wooden box.",
+    "After eighty-one days at sea, H4 lost just five seconds, outperforming the astronomers by a factor of three.",
+    "Using bimetallic strips to counter temperature changes, it acted like a pocket GPS two centuries before satellites.",
+    "Yet the Board delayed his payout for years, shocked that a simple pocket watch had conquered the ocean."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1761",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE LONGITUDE TRIAL",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "5 SECONDS LOST / 81 DAYS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "HARRISON'S H4 CHRONOMETER",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "How One Electrician Fried the Atlantic Cable",
+   "description": "In 1858, the first transatlantic telegraph cable went silent after an overconfident engineer pumped 2,000 volts straight into it.\n\nSources:\n- Gordon, John Steele. 'A Thread Across the Ocean: The Heroic Story of the Transatlantic Cable.'\n- Institution of Engineering and Technology Archives.",
+   "tags": [
+    "history",
+    "technology",
+    "failure",
+    "engineering",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1858, an arrogant electrician blasted two thousand volts into the first transatlantic telegraph cable, frying the world's greatest engineering marvel in weeks.",
+    "Chief electrician Wildman Whitehouse and physicist William Thomson gathered in a damp Irish relay station to send signals across three thousand miles of ocean.",
+    "Whitehouse sneered at Thomson's delicate mirror receiver, boasting, \"Weak signals need massive voltage, not fragile toys.\"",
+    "Thomson adjusted his glass mirror and warned, \"High voltage will burn the insulation from within.\"",
+    "Whitehouse hooked up gigantic induction coils, forcing Morse code through the cable while Thomson's tiny light beam quietly flickered on the wall.",
+    "Within thirty days, the massive electrical shocks destroyed the underwater gutta-percha coating, completely silencing the cable between continents.",
+    "Thomson's mirror galvanometer detected micro-amps of current using reflected light, working like a hearing aid for whisper-quiet electrical signals.",
+    "Whitehouse was fired in disgrace after proving that brute force could easily fry a historic ocean cable."
+   ],
+   "cards": [
+    {
+     "text": "VALENTIA, 1858",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "TRANSATLANTIC CABLE",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "2,000 VOLTS APPLIED",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CABLE DESTROYED IN 30 DAYS",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
