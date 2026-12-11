@@ -1,0 +1,265 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Was Mocked For Washing His Hands",
+   "description": "In 1847, Dr. Ignaz Semmelweis discovered that handwashing with chlorine solution dramatically reduced hospital fever rates in Vienna.\n\nSources:\n- Semmelweis, I. (1861). The Etiology, Concept, and Prophylaxis of Childbed Fever.\n- World Health Organization Historical Archives.",
+   "tags": [
+    "history",
+    "medicalhistory",
+    "science",
+    "shorts",
+    "vienna"
+   ],
+   "script_lines": [
+    "In 1847, a doctor forced every surgeon in Vienna to scrub their hands in bleach before touching a patient.",
+    "Dr. Ignaz Semmelweis was desperate to stop an unexplained fever tearing through the hospital\u2019s first maternity ward.",
+    "His boss scoffed, calling the chlorine routine \"an absurd waste of time that irritates professional hands.\"",
+    "Semmelweis stood firm, arguing that doctors carried unseen particles directly from the autopsy room to mothers.",
+    "Skeptical surgeons complained for weeks while scrubbing, waiting for the young doctor's crazy experiment to fail.",
+    "But within thirty days, maternal mortality in the ward plummeted from eighteen percent down to under two percent.",
+    "Rinsing away microscopic decay was like wiping grease off a wrench before passing it to another mechanic.",
+    "After the fever subsided, skeptics finally understood why everyone had to scrub their hands in bleach."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L2",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "BLEACH SCRUB ORDER",
+     "from": "L0",
+     "to": "L2",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "CHIEF SURGEON MOCKS",
+     "from": "L2",
+     "to": "L5",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "\"AN ABSURD WASTE OF TIME\"",
+     "from": "L2",
+     "to": "L5",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "18% TO UNDER 2%",
+     "from": "L5",
+     "to": "L7",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "FEVER RATES PLUMMET",
+     "from": "L5",
+     "to": "L7",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "HYGIENE REVOLUTION",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "ALWAYS SCRUB YOUR HANDS",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Carpenter Who Solved Longitude With a Pocket Watch",
+   "description": "In 1761, John Harrison proved that a mechanical clock could accurately track longitude at sea, outperforming top astronomers.\n\nSources:\n- Sobel, D. (1995). Longitude: The True Story of a Lone Genius.\n- Royal Museums Greenwich Archives.",
+   "tags": [
+    "history",
+    "clockwork",
+    "navigation",
+    "shorts",
+    "inventions"
+   ],
+   "script_lines": [
+    "In 1761, a self-taught carpenter handed the British Admiralty a brass pocket watch and claimed it would navigate the globe.",
+    "John Harrison had spent thirty years building timepieces to solve the dangerous mystery of calculating longitude at sea.",
+    "Astronomer Royal Nevil Maskelyne scoffed, claiming \"a mere mechanic cannot solve what astronomical charts have not.\"",
+    "Harrison stubbornly replied that tick-tock precision beats reading cloudy night skies every single time.",
+    "Skeptics watched smugly as massive Atlantic storms battered the test ship, expecting the fragile springs to snap.",
+    "Instead, after an eighty-one day voyage, the watch was off by just five seconds, identifying their position within one mile.",
+    "Keeping exact time at sea with tiny gears worked like carrying a steady kitchen timer through a violent earthquake.",
+    "It took decades for experts to yield, but Harrison proved that a simple brass watch could navigate the globe."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1761",
+     "from": "L0",
+     "to": "L2",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE LONGITUDE WATCH",
+     "from": "L0",
+     "to": "L2",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "ASTRONOMERS SCOFF",
+     "from": "L2",
+     "to": "L5",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "\"A MERE MECHANIC\"",
+     "from": "L2",
+     "to": "L5",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "81 DAYS / 5 SECONDS",
+     "from": "L5",
+     "to": "L7",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "ACCURATE TO 1 MILE",
+     "from": "L5",
+     "to": "L7",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "NAVIGATION SOLVED",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE POCKET WATCH WINS",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Messiest Lab Desk That Saved Millions",
+   "description": "In 1928, Alexander Fleming discovered penicillin after returning from vacation to find mold killing bacteria in an unwashed petri dish.\n\nSources:\n- Macfarlane, G. (1984). Alexander Fleming: The Man and the Myth.\n- Imperial College London Historical Records.",
+   "tags": [
+    "history",
+    "science",
+    "penicillin",
+    "shorts",
+    "discovery"
+   ],
+   "script_lines": [
+    "In 1928, a messy Scottish scientist left dirty petri dishes sitting by an open window and accidentally changed medicine forever.",
+    "Alexander Fleming had just returned to his cluttered London laboratory after a long summer vacation.",
+    "His colleague glanced at the green mold covering the table and laughed, calling the lab \"a total disaster zone.\"",
+    "Fleming calmly peered closer, pointing out a clear ring where deadly bacteria had suddenly dissolved around the mold.",
+    "Skeptical assistants scoffed at the strange liquid, assuming it was far too weak to ever kill real infections.",
+    "But laboratory tests proved the mold juice wiped out dangerous bacteria even when diluted eight hundred times.",
+    "The active penicillin was acting like a tiny security guard clearing away unwanted trespassers from a crowded doorway.",
+    "Scientists ignored it for a decade, forgetting how a messy desk by an open window changed medicine forever."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1928",
+     "from": "L0",
+     "to": "L2",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DIRTY PETRI DISHES",
+     "from": "L0",
+     "to": "L2",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "MESSY DESK MOCKED",
+     "from": "L2",
+     "to": "L5",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "\"A TOTAL DISASTER ZONE\"",
+     "from": "L2",
+     "to": "L5",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "DILUTED 800 TIMES",
+     "from": "L5",
+     "to": "L7",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "BACTERIA DESTROYED",
+     "from": "L5",
+     "to": "L7",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "PENICILLIN DISCOVERED",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "ACCIDENTAL MEDICINE",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
