@@ -1,0 +1,313 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Bleached His Staff (Vienna, 1847)",
+   "description": "In 1847, Dr. Ignaz Semmelweis discovered that washing hands in chlorine solution dramatically reduced hospital mortality, despite fierce pushback from senior doctors.\n\nSources:\n- Carter, K. C. (1983). Childbed Fever: A Scientific Biography of Ignaz Semmelweis.\n- World Health Organization Historical Archives.",
+   "tags": [
+    "history",
+    "medicalhistory",
+    "science",
+    "education",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1847, a Hungarian doctor ordered his entire staff to wash their hands in bleach before touching patients.",
+    "Ignaz Semmelweis noticed women in Ward One were dying at three times the rate of Ward Two, simply because Ward One doctors came straight from dissecting corpses.",
+    "Senior physicians laughed, saying, \"Gentlemen are clean, and our hands cannot carry unseen poison.\"",
+    "Semmelweis stubbornly installed basins of chlorine solution anyway and forced every doctor to scrub.",
+    "At first, senior doctors complained of harsh chemicals and refused to comply during night shifts.",
+    "But within months, the mortality rate in Ward One plunged from eighteen percent down to under two percent.",
+    "The chlorine had stripped away microscopic pathogens, acting like a reset button for clean surgical care.",
+    "And it all started when one stubborn doctor demanded everyone wash their hands in bleach."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DOCTOR ORDERS BLEACH WASH",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "WARD ONE MORTALITY",
+     "from": "L1",
+     "to": "L2",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DOCTORS VS MIDWIVES",
+     "from": "L1",
+     "to": "L2",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "ELITE DOCTORS SCOFF",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "\"GENTLEMEN ARE CLEAN\"",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "DEATH RATE PLUNGES",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "18% DOWN TO UNDER 2%",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "SAVED BY BLEACH",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "AN EARLY HYGIENE TRIUMPH",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Carpenter's Watch That Saved Ships (London, 1761)",
+   "description": "John Harrison spent decades perfecting the H4 marine chronometer, proving to a skeptical Board of Longitude that mechanical clocks could navigate the open ocean.\n\nSources:\n- Sobel, D. (1995). Longitude: The True Story of a Lone Genius Who Solved the Greatest Scientific Problem of His Time.\n- National Maritime Museum, Greenwich.",
+   "tags": [
+    "history",
+    "navigation",
+    "inventions",
+    "science",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1761, a self-taught carpenter claimed a pocket watch could navigate the entire Atlantic Ocean.",
+    "Britain\u2019s Board of Longitude had offered twenty thousand pounds to anyone who could stop ships from crashing into hidden reefs.",
+    "The Astronomer Royal scoffed, saying, \"Only the stars and moon can guide a ship, not a toy clock.\"",
+    "John Harrison handed over his watch, H4, insisting gears carved of wood and steel were truer than the sky.",
+    "During eighty-one days at sea through freezing storms and tropical heat, scholars predicted the spring mechanism would fail.",
+    "When the ship reached Jamaica, Harrison\u2019s watch was off by just five seconds\u2014placing them within one mile of their position.",
+    "By keeping perfect time, the watch calculated longitude like an ancient GPS running on ticking springs.",
+    "Proving a simple pocket watch could safely cross the ocean."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1761",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CARPENTER'S POCKET WATCH",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "LONGITUDE PRIZE",
+     "from": "L1",
+     "to": "L2",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "\u00a320,000 AT STAKE",
+     "from": "L1",
+     "to": "L2",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "ROYAL ASTRONOMER",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "\"ONLY STARS CAN GUIDE US\"",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "ARRIVAL IN JAMAICA",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "OFF BY JUST 5 SECONDS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "THE H4 CHRONOMETER",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "MECHANICAL OCEAN GPS",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Great Frog Leg Feud (Italy, 1791)",
+   "description": "A scientific feud between Luigi Galvani and Alessandro Volta over twitching frog legs led to the invention of the world's first chemical battery.\n\nSources:\n- Piccolino, M., & Bresadola, M. (2013). Shocking Frogs: Galvani, Volta, and the Electric Origins of Neuroscience.\n- Royal Society of London Archives.",
+   "tags": [
+    "history",
+    "science",
+    "inventions",
+    "physics",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1791, an Italian scientist claimed electricity lived inside dead frog legs.",
+    "Luigi Galvani hung legs on a brass hook against an iron railing, watching the muscles twitch wildly.",
+    "Physicist Alessandro Volta sneered at the idea, saying, \"The animal produces nothing\u2014it\u2019s just a wet metal reaction.\"",
+    "Galvani insisted biological life held a divine electrical fluid that brought dead flesh back to motion.",
+    "For years, Galvani\u2019s supporters celebrated animal electricity while Volta meticulously stacked disks of zinc and silver in salt water.",
+    "Volta\u2019s artificial stack produced a steady electrical spark without a single piece of biological tissue present.",
+    "The frog legs were just moist conductors, like wet sponges bridging two different metals to release electrons.",
+    "Yet Volta\u2019s feud over dead frog legs accidentally created the world's first electric battery."
+   ],
+   "cards": [
+    {
+     "text": "ITALY, 1791",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "FROG LEGS & ELECTRICITY",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "ANIMAL ELECTRICITY",
+     "from": "L1",
+     "to": "L2",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "GALVANI'S LAB DISCOVERY",
+     "from": "L1",
+     "to": "L2",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "VOLTA SKEPTICAL",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "\"IT'S JUST WET METAL\"",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "VOLTAIC PILE",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "FIRST CHEMICAL BATTERY",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "SPARK OF GENIUS",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "FROM FROGS TO BATTERIES",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
