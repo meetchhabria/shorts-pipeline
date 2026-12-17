@@ -1,0 +1,265 @@
+{
+ "options": [
+  {
+   "title": "The Bleach Wash That Saved Millions",
+   "description": "In 1847, Dr. Ignaz Semmelweis discovered that doctors washing their hands with chlorinated lime could stop childbed fever. Sources: World Health Organization historical archives, Semmelweis (1861) 'Etiology, Concept and Prophylaxis of Childbed Fever'.",
+   "tags": [
+    "history",
+    "science",
+    "medicalhistory",
+    "education",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1847, a Hungarian doctor forced his entire staff to plunge their hands into harsh chlorine wash, claiming invisible cadaver particles were killing patients.",
+    "Dr. Ignaz Semmelweis ran Vienna\u2019s maternity clinic, where one ward lost mothers at five times the rate of the midwife-run ward next door.",
+    "His chief superior scoffed, \"Fever comes from bad air and anxiety, not dirty doctor hands!\"",
+    "Semmelweis grabbed the washbasin, slammed it on the table, and snapped, \"Wash your hands or leave my clinic!\"",
+    "For weeks, doctors complained of cracked skin, while traditionalists insisted the whole ritual was an insult to gentlemen.",
+    "Then the mortality rate dropped from eighteen percent straight down to one point two, stunning the hospital board.",
+    "Chlorinated lime was destroying microscopic bacteria long before germ theory, scrubbing away deadly hitchhikers like grease off a pan.",
+    "And it all started because one stubborn doctor demanded everyone wash their hands in bleach."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DOCTOR DEMANDS BLEACH WASH",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "\"DIRTY DOCTOR HANDS!\"",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CHIEF SURGEON MOCKS IDEA",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "18% DOWN TO 1.2%",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DEATH RATES PLUMMET",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "GERM THEORY BEGINS",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "WASH YOUR HANDS",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Scurvy Experiment of 1747",
+   "description": "James Lind conducted one of the first controlled clinical trials in history aboard HMS Salisbury in 1747. Sources: Royal Naval Museum, Lind's 'A Treatise of the Scurvy' (1753).",
+   "tags": [
+    "history",
+    "science",
+    "scurvy",
+    "navy",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1747, a Scottish navy surgeon gave dying sailors two oranges a day while forcing others to drink diluted sulfuric acid.",
+    "Dr. James Lind was trapped aboard HMS Salisbury, desperate to cure scurvy, a disease wiping out more sailors than enemy cannon fire.",
+    "The ship's officer mocked the fruit diet, snorting, \"Acid and vinegar build tough men, not citrus!\"",
+    "Lind held up a wooden crate of lemons and replied, \"The proof stays in the sick bay.\"",
+    "For six days, the acid drinkers grew weaker and groaned, while traditional naval remedies failed completely.",
+    "On day six, the two citrus-fed sailors stood up, fully recovered and ready for duty, leaving the officer speechless.",
+    "Vitamin C was repairing their connective tissue at a cellular level, like fresh mortar rebuilding a crumbling brick wall.",
+    "Proving that two simple oranges could save a fleet when sulfuric acid couldn't."
+   ],
+   "cards": [
+    {
+     "text": "HMS SALISBURY, 1747",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE FIRST CLINICAL TRIAL",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "\"CITRUS IS FOR WEAKLINGS\"",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "OFFICER MOCKS FRUIT CURE",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "DAY 6: FULL RECOVERY",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CITRUS FEEDS SURVIVE",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "VITAMIN C DISCOVERY",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "ORANGES BEAT ACID",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Meat on a String Experiment",
+   "description": "In 1825, Army physician William Beaumont studied human digestion through an open gastric fistula in Alexis St. Martin. Sources: Beaumont (1833) 'Experiments and Observations on the Gastric Juice', U.S. National Library of Medicine.",
+   "tags": [
+    "history",
+    "science",
+    "biology",
+    "digestion",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1825, an army doctor tied raw meat to a silk string and lowered it straight into a man\u2019s unhealed stomach hole.",
+    "Dr. William Beaumont was treating fur trapper Alexis St. Martin, who survived a gunshot that left a permanent open window into his belly.",
+    "A local doctor laughed at the experiment, saying, \"Stomachs grind food like a millstone, you won't see juice work!\"",
+    "Beaumont pulled back the flap of skin and insisted, \"The stomach brews, it doesn't grind.\"",
+    "Hours ticked by while St. Martin sat quietly in a chair, feeling the string dangle inside his digestive tract.",
+    "When Beaumont pulled the string back out, the meat was entirely dissolved in broad daylight, shocking the onlookers.",
+    "Gastric juice contained hydrochloric acid breaking down proteins chemically, like dropping sugar cubes into hot tea.",
+    "All revealed because a stubborn doctor lowered raw meat into an open stomach hole."
+   ],
+   "cards": [
+    {
+     "text": "FORT MACKINAC, 1825",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "MEAT ON A SILK STRING",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "\"STOMACHS ARE MILLSTONES\"",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "RIVAL DOCTOR SCOFFS",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "MEAT DISSOLVED",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DIGESTION PROVED CHEMICAL",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "GASTRIC SCIENCE BORN",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "INSIDE THE HUMAN STOMACH",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
