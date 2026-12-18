@@ -1,0 +1,169 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Was Mocked For Washing His Hands",
+   "description": "In 1847, Dr. Ignaz Semmelweis discovered that washing hands in chlorine reduced maternal mortality in Vienna General Hospital. Sources: CDC History of Hand Hygiene; Semmelweis, I. (1861) 'Etiology, Concept and Prophylaxis of Childbed Fever'.",
+   "tags": [
+    "history",
+    "medicalhistory",
+    "science",
+    "vienna",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1847, a Hungarian doctor forced his entire surgical staff to wash their hands in bleach before touching pregnant women, instantly infuriating his senior boss.",
+    "Ignaz Semmelweis noticed that patients examined by medical students died at three times the rate of those attended by midwives in the same hospital.",
+    "His supervisor scoffed, declaring, 'A gentleman\u2019s hands are inherently clean, Semmelweis, you are wasting our time.'",
+    "Semmelweis stubbornly replied, 'Wash them anyway.'",
+    "For months, senior staff ignored his orders, calling the chlorine solution a foul, useless nuisance.",
+    "But when Semmelweis strictly enforced the wash basins outside Clinic One, maternal deaths plummeted from nearly eighteen percent down to under two.",
+    "Microscopic particles were being carried straight from autopsy tables to delivery rooms, like spreading invisible flour off a baker's hands.",
+    "Which is why a desperate doctor once forced his entire staff to wash their hands in bleach."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "MATERNITY CLINIC NO. 1",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "18% TO UNDER 2%",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "MORTALITY PLUMMETS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Surgeon Who Dangled Meat Into a Living Stomach",
+   "description": "Dr. William Beaumont conducted 51 experiments on Alexis St. Martin's healed gastric fistula starting in 1825. Sources: Beaumont, W. (1833) 'Experiments and Observations on the Gastric Juice, and the Physiology of Digestion'.",
+   "tags": [
+    "history",
+    "science history",
+    "medicine",
+    "experiments",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1825, an army surgeon began dangling raw meat on silk strings directly into a living man's stomach hole.",
+    "Alexis St. Martin had survived a gunshot wound that healed strangely, leaving a permanent window straight into his abdomen.",
+    "A visiting physician scoffed, 'Stomach acid is just warm water, you will learn nothing from a hole.'",
+    "Doctor William Beaumont replied, 'Watch the beef.'",
+    "Skeptics insisted digestion was just mechanical grinding inside the belly, expecting the suspended meat to stay whole.",
+    "But hours later, Beaumont pulled out the silk string, revealing the steak dissolved into liquid by gastric juices alone.",
+    "Beaumont performed fifty-one experiments proving stomach acid breaks down food chemically, like dipping sugar cubes into boiling tea.",
+    "All because a stubborn surgeon spent years dangling raw meat on strings into a living stomach."
+   ],
+   "cards": [
+    {
+     "text": "FORT MACKINAC, 1825",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DR. WILLIAM BEAUMONT",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "51 EXPERIMENTS",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DIGESTIVE SCIENCE BORN",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Pocket Watch That Outsmarted Royal Astronomers",
+   "description": "John Harrison solved the Longitude problem with his H4 marine chronometer in 1761. Sources: Sobel, D. (1995) 'Longitude'; Royal Observatory Greenwich Archives.",
+   "tags": [
+    "history",
+    "inventions",
+    "navigation",
+    "clocks",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1761, a self-taught carpenter handed royal astronomers an oversized pocket watch and claimed it could map the entire globe.",
+    "Ships kept wrecking because sailors could not calculate longitude without a sea clock that survived ocean humidity and rocking.",
+    "The Astronomer Royal sneered, 'A mechanical toy cannot beat the stars, Harrison.'",
+    "John Harrison snapped back, 'My brass ticks true.'",
+    "The Longitude Board refused to hand over the twenty thousand pound prize, convinced only astronomical tables were reliable.",
+    "But after an eighty-one day voyage across the Atlantic to Jamaica, Harrison\u2019s watch lost just five seconds, outperforming every star chart.",
+    "Temperature-compensating bimetallic strips kept the clock precise within one-tenth of a second per day, acting like a self-adjusting lever.",
+    "Proving a self-taught carpenter's oversized pocket watch could truly map the world."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1761",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE LONGITUDE PROBLEM",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "5 SECONDS LOST",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "81-DAY ATLANTIC VOYAGE",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
