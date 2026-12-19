@@ -1,0 +1,265 @@
+{
+ "options": [
+  {
+   "title": "The Bleach Solution of 1847",
+   "description": "How Ignaz Semmelweis discovered antiseptic handwashing at Vienna General Hospital in 1847.\n\nSources:\n- Semmelweis, I. (1861). The Etiology, Concept, and Prophylaxis of Childbed Fever.\n- Loudon, I. (2000). Ignaz Semmelweis and the prevention of puerperal fever. BMJ.",
+   "tags": [
+    "history",
+    "science",
+    "medicine",
+    "microbiology",
+    "shortshistory"
+   ],
+   "script_lines": [
+    "In 1847, a Hungarian doctor made his team plunge their hands into harsh bleach solution before touching a single patient.",
+    "Ignaz Semmelweis noticed that women in the doctor-led ward died at triple the rate of those attended by midwives.",
+    "His supervisor mocked the obsession, claiming bad air was to blame and snorting, \"Wash hands to stop invisible poison?\"",
+    "Semmelweis stayed stubborn, insisting that doctors carried unseen particles straight from autopsy rooms on their bare hands.",
+    "At first, angry colleagues complained about raw, irritated skin and refused to follow his strict scrub ritual.",
+    "But within weeks, mortality in the doctor-led ward plunged from eighteen percent down to under two percent.",
+    "Germs were still unknown, but scrubbing removed pathogens like wiping greasy fingerprint smudges off clean glass.",
+    "And it all started when one stubborn man forced doctors to plunge their hands into bleach."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "VIENNA GENERAL HOSPITAL",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "DR. IGNAZ SEMMELWEIS",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "MATERNITY WARD STUDY",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "MORTALITY RATE",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "18% DROPPED TO UNDER 2%",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "ANTISEPTIC HYGIENE",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "FOUNDATION OF MODERN MEDICINE",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Scurvy Experiment of 1747",
+   "description": "Dr. James Lind conducts history's first controlled clinical trial aboard HMS Salisbury.\n\nSources:\n- Lind, J. (1753). A Treatise of the Scurvy.\n- Baron, J. H. (2009). Sailors' scurvy, James Lind, and orange juice. Journal of the Royal Society of Medicine.",
+   "tags": [
+    "history",
+    "maritime",
+    "science",
+    "nutrition",
+    "shortshistory"
+   ],
+   "script_lines": [
+    "In 1747, a Scottish naval doctor fed dying sailors fresh oranges while giving others diluted sulfuric acid.",
+    "James Lind was running history's first controlled clinical trial aboard HMS Salisbury to solve the mystery of scurvy.",
+    "Senior surgeons mocked his fruit idea, scoffing, \"How can a sweet lemon succeed where pure acid fails?\"",
+    "Lind remained obstinate, dividing twelve sick sailors into pairs and forcing each pair to drink a different potion.",
+    "For days, the acid and vinegar groups grew weaker while critics laughed at the waste of expensive citrus.",
+    "Then the orange-fed pair suddenly recovered completely, walking the deck to help nurse the remaining men.",
+    "Scurvy wiped out thousands, but two daily oranges recharged human cells like fresh fuel in a sputtering engine.",
+    "And it all began when one naval doctor pitted acid against fresh oranges."
+   ],
+   "cards": [
+    {
+     "text": "HMS SALISBURY, 1747",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "FIRST CONTROLLED TRIAL",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "DR. JAMES LIND",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "SEARCHING FOR A SCURVY CURE",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "SIX TEST PAIRS",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CITRUS VS. SULFURIC ACID",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "VITAMIN C DISCOVERY",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "REVOLUTIONIZING NAVAL HEALTH",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Dirty Dish That Saved Millions",
+   "description": "How Alexander Fleming accidentally discovered penicillin in 1928.\n\nSources:\n- Fleming, A. (1929). On the antibacterial action of cultures of a penicillium. British Journal of Experimental Pathology.\n- Macfarlane, G. (1984). Alexander Fleming: The Man and the Myth.",
+   "tags": [
+    "history",
+    "science",
+    "biology",
+    "penicillin",
+    "shortshistory"
+   ],
+   "script_lines": [
+    "In 1928, a Scottish scientist left a stack of dirty bacteria culture plates by an open window before taking a vacation.",
+    "Alexander Fleming returned to his cluttered London laboratory to throw out what looked like a failed experiment.",
+    "His assistant scoffed at the moldy clutter, saying, \"Toss that rotten fungus out, it totally ruined the dish.\"",
+    "Fleming stayed curious, stubborn enough to hold the contaminated plate to the light before throwing it away.",
+    "Colleagues ignored mold contamination for decades, treating stray spores as mere laboratory waste.",
+    "But around this specific blue mold ring, every dangerous bacteria strain had completely dissolved into clear liquid.",
+    "Penicillin breaks down bacterial cell walls like a sharp pin popping a water balloon, revolutionizing modern medicine.",
+    "It transformed human history forever, all because one scientist refused to scrub his dirty dishes."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1928",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "ST. MARY'S HOSPITAL LAB",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "ALEXANDER FLEMING",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "ACCIDENTAL CONTAMINATION",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "PENICILLIUM NOTATUM",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "BACTERIAL CLEAR ZONE",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "FIRST ANTIBIOTIC",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "SAVED 200+ MILLION LIVES",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
