@@ -1,0 +1,169 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Was Mocked For Washing His Hands",
+   "description": "In 1847, Dr. Ignaz Semmelweis discovered that chlorine handwashing could drastically reduce hospital fever deaths, long before germ theory was accepted.\n\nSources:\n- Loudon, I. (2000). The Tragedy of Childbed Fever. Oxford University Press.\n- Semmelweis, I. (1861). Etiology, Concept and Prophylaxis of Childbed Fever.",
+   "tags": [
+    "history",
+    "medicalhistory",
+    "science",
+    "vienna",
+    "shortshistory"
+   ],
+   "script_lines": [
+    "In 1847, a doctor forced his staff to scrub their hands in harsh chlorine bleach, cutting hospital infections almost instantly.",
+    "Ignaz Semmelweis had noticed mothers in the doctor-led maternity ward were dying at triple the rate of those attended by midwives.",
+    "Senior physicians mocked the theory, insisting that a gentleman's hands were inherently clean and pure.",
+    "Semmelweis stood his ground, posting a strict sign beside a simple basin of lime solution.",
+    "Skeptics grumbled about raw skin, and for weeks doctors routinely bypassed the smelly tub.",
+    "But when mandatory washing was enforced, mortality plummeted from eighteen percent down to less than two percent.",
+    "Removing unseen particles worked like rinsing grease off a frying pan long before germ theory was accepted.",
+    "It all began when one stubborn Hungarian doctor forced everyone to scrub before touching a patient."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "GENERAL HOSPITAL",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "DEATH RATE PLUMMETS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "18% DOWN TO UNDER 2%",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Doctor Who Lowered Food Into a Living Stomach",
+   "description": "In 1825, Dr. William Beaumont conducted pioneering digestion experiments on Alexis St. Martin through an unhealed gastric fistula.\n\nSources:\n- Beaumont, W. (1833). Experiments and Observations on the Gastric Juice, and the Physiology of Digestion.\n- Myer, J. S. (1912). Life and Letters of Dr. William Beaumont.",
+   "tags": [
+    "history",
+    "science",
+    "medicine",
+    "biology",
+    "historyfacts"
+   ],
+   "script_lines": [
+    "In 1825, an army surgeon dangled raw meat on silk strings directly into a living man's stomach hole.",
+    "Dr. William Beaumont was caring for Alexis St. Martin, a trapper left with an unclosed gastric fistula after an accident.",
+    "Rival doctors mocked the strange experiment, claiming stomach acid was just plain water and the test was useless.",
+    "Beaumont kept working anyway, lowering cabbage and pork straight inside through the open flap.",
+    "Initial attempts caused agonizing nausea, making it look like the doubters were entirely right.",
+    "Yet after two hundred documented trials, Beaumont proved hydrochloric acid broke down food without any mechanical grinding.",
+    "It was like pouring vinegar over baking soda, solving a mystery that had baffled medicine for centuries.",
+    "Which is why an army surgeon spent years dropping food on strings into a man's open belly."
+   ],
+   "cards": [
+    {
+     "text": "MACKINAC ISLAND, 1825",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "FORT MACKINAC",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "200+ EXPERIMENTS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CHEMICAL DIGESTION PROVEN",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Carpenter's Clock That Solved Navigation",
+   "description": "In 1761, John Harrison's marine chronometer H4 proved that precise timekeeping could solve the global marine longitude problem.\n\nSources:\n- Sobel, D. (1995). Longitude: The True Story of a Lone Genius Who Solved the Greatest Scientific Problem of His Time.\n- Quill, H. (1966). John Harrison: The Man Who Found Longitude.",
+   "tags": [
+    "history",
+    "navigation",
+    "inventions",
+    "maritime",
+    "horology"
+   ],
+   "script_lines": [
+    "In 1761, a self-taught carpenter claimed a silver pocket watch could safely navigate a battleship across the entire Atlantic.",
+    "John Harrison wanted to win Britain's massive longitude prize by tracking time at sea without relying on the stars.",
+    "Royal astronomers mocked his watch, claiming sea dampness and waves would wreck its gears in days.",
+    "Harrison ignored them, placing his prized ticking clock into his son's hands for an Atlantic voyage.",
+    "Rough storms battered the ship for weeks, and early navigator logs suggested the watch was losing time fast.",
+    "But after eighty-one days at sea, the watch was off by only five seconds, spotting land days before official charts.",
+    "It was like keeping perfect time on a violent roller coaster using only brass springs and jewels.",
+    "Proven right, a carpenter's oversized pocket watch forever changed how humanity navigated the oceans."
+   ],
+   "cards": [
+    {
+     "text": "ATLANTIC OCEAN, 1761",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "HMS DEPTFORD VOYAGE",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "81 DAYS AT SEA",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "OFF BY ONLY 5 SECONDS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
