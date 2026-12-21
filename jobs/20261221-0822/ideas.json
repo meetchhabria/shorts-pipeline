@@ -1,0 +1,169 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Bleached His Hands (1847)",
+   "description": "In 1847, Dr. Ignaz Semmelweis discovered that washing hands in chlorine bleach dramatically reduced maternity ward deaths.\n\nSources: World Health Organization historical archives, Britannica (Ignaz Semmelweis).",
+   "tags": [
+    "history",
+    "medicalhistory",
+    "science",
+    "vienna",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1847, a Hungarian doctor forced his entire hospital ward to scrub their hands in harsh chlorine bleach before delivering babies.",
+    "Ignaz Semmelweis noticed women in the doctor-led clinic died at five times higher rates than in the midwife-led clinic down the hall.",
+    "His chief superior mocked the new rule, declaring, \"Gentlemen are clean, and washing hands is an insult to our noble profession!\"",
+    "Semmelweis stubbornly replied, \"Clean your hands anyway, or stay out of my ward.\"",
+    "Doctors complained of ruined skin while early mortality rates flickered, leaving doubters convinced the bleach was useless.",
+    "But within months, maternal mortality in his ward plummeted from eighteen percent down to under two percent.",
+    "Invisible decaying particles were being transferred directly from autopsy tables, like tracking invisible mud onto clean carpets.",
+    "And that is why a stubborn doctor forced his staff to scrub in harsh chlorine bleach."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DOCTORS SCRUBBED HANDS",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "18% TO UNDER 2%",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DEATH RATE PLUMMETS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Hole in the Stomach (1822)",
+   "description": "Dr. William Beaumont conducted pioneering digestion research by inserting food tied to strings directly into a patient's open stomach wound.\n\nSources: Smithsonian Institution, US Army Medical Department History.",
+   "tags": [
+    "history",
+    "science",
+    "medicine",
+    "experiment",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1822, an army surgeon began dropping bits of food tied to silk threads straight into an open hole in a man's stomach.",
+    "Doctor William Beaumont was treating Alexis St. Martin, a fur trapper who survived a shotgun blast that left a permanent hole into his stomach.",
+    "A visiting physician laughed at the setup, saying, \"The stomach is just a mechanical churn, you cannot watch digestion live!\"",
+    "Beaumont held the thread firmly and replied, \"Watch what happens in one hour.\"",
+    "Early trials produced terrible stomach cramps, making skeptics claim the human organ would simply digest itself.",
+    "But over eleven years, Beaumont pulled out digested food samples, proving stomach acid breaks down food chemically.",
+    "Gastric juice dissolved protein at body temperature, working like household acid melting down raw meat in a glass jar.",
+    "And that is why a surgeon dropped food on threads straight into an open hole in a man's stomach."
+   ],
+   "cards": [
+    {
+     "text": "MICHIGAN, 1822",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DIGESTION ON A STRING",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "11 YEARS / 238 TRIALS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CHEMICAL DIGESTION PROVED",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Pocket Watch That Saved the Navy (1759)",
+   "description": "John Harrison spent decades perfecting the marine chronometer to solve the ocean longitude problem.\n\nSources: Royal Museums Greenwich, National Maritime Museum.",
+   "tags": [
+    "history",
+    "inventions",
+    "navy",
+    "longitude",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1759, a quiet carpenter walked into the Royal Observatory carrying a shiny pocket watch and promised to save the Navy.",
+    "John Harrison spent decades trying to solve longitude, a crisis causing catastrophic shipwrecks across open oceans.",
+    "Astronomer Royal Nevil Maskelyne scoffed, \"Only the movements of the stars can guide ships, not a box of springs!\"",
+    "Harrison held up his brass timepiece and answered, \"My watch keeps ticking even when the stars are hidden by storms.\"",
+    "High ocean waves and salt air caused early clock prototypes to rust, giving doubters total confidence in astronomy.",
+    "Yet after an eighty-one day ocean voyage across the Atlantic, Harrison's watch lost just five seconds.",
+    "Temperature-compensated balance springs maintained uniform ticks, keeping time as steadily as a heart during a hurricane.",
+    "And that is how a quiet carpenter walked into the observatory carrying a shiny pocket watch."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1759",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE LONGITUDE PRIZE",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "81 DAYS AT SEA",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "LOST ONLY 5 SECONDS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
