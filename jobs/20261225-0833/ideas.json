@@ -1,0 +1,167 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Was Mocked For Washing Hands",
+   "description": "In 1847, Dr. Ignaz Semmelweis discovered that handwashing saved lives at Vienna General Hospital, though his peers scoffed at the idea. Sources: Carter, K. C. (1983). 'Childbed Fever: A Scientific Biography of Ignaz Semmelweis'.",
+   "tags": [
+    "history",
+    "medicalhistory",
+    "science",
+    "vienna",
+    "education"
+   ],
+   "script_lines": [
+    "In 1847, a Hungarian doctor forced his hospital staff to wash their hands in a harsh chemical solution before touching patients.",
+    "Ignaz Semmelweis noticed that mothers in his doctor-led maternity ward died at terrifying rates compared to the nearby midwife ward.",
+    "Senior physicians mocked him, claiming that gentlemen had clean hands and that toxic air in the city caused the deaths.",
+    "Semmelweis stood his ground, insisting doctors carried unseen organic particles straight from autopsies into the delivery room.",
+    "Doubters resisted, but Semmelweis placed basins of chlorinated lime solution outside every doorway and mandated scrubbing.",
+    "Within weeks, mortality in his maternity ward subsided from eighteen percent down to under two percent.",
+    "Rinsing away microscopic organic matter stopped the spread, much like scrubbing sticky grease off plates before serving dinner.",
+    "And it all started when one stubborn doctor insisted everyone wash their hands."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L2",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CHLORINE HANDWASHING",
+     "from": "L0",
+     "to": "L2",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "DEATH RATE DROPPED",
+     "from": "L5",
+     "to": "L7",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "FROM 18% TO UNDER 2%",
+     "from": "L5",
+     "to": "L7",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Surgeon Who Lowered Food Into a Hole in a Man's Stomach",
+   "description": "In 1825, Dr. William Beaumont conducted pioneering experiments on digestion using Alexis St. Martin's healed stomach fistula. Sources: Myer, J. S. (1912). 'Life and Letters of Dr. William Beaumont'.",
+   "tags": [
+    "history",
+    "science",
+    "biology",
+    "medicine",
+    "stem"
+   ],
+   "script_lines": [
+    "In 1825, an army surgeon tied a piece of raw meat to a silk string and lowered it straight into a living man's stomach.",
+    "Patient Alexis St. Martin had survived a gunshot wound, but his stomach healed open to the outside world, creating a permanent window.",
+    "Rival doctors scoffed, insisting the stomach was just a mechanical grinder that mashed food up physically.",
+    "Dr. William Beaumont refused to listen, repeatedly pulling the string out at set intervals to observe the meat dissolving.",
+    "For eight years, Beaumont conducted over two hundred and thirty distinct experiments through the stomach opening.",
+    "He extracted pure stomach acid, proving hydrochloric acid breaks down food like a vat of liquid chemical scissors.",
+    "And he revolutionized human digestion forever, simply by lowering dinner into a living man's stomach."
+   ],
+   "cards": [
+    {
+     "text": "MACKINAC ISLAND, 1825",
+     "from": "L0",
+     "to": "L2",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE LIVING STOMACH",
+     "from": "L0",
+     "to": "L2",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "238 EXPERIMENTS",
+     "from": "L4",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DISCOVERING GASTRIC ACID",
+     "from": "L4",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Carpenter Who Solved Navigation With a Pocket Watch",
+   "description": "John Harrison beat elite astronomers to solve the longitude problem using his precise sea watch, H4. Sources: Sobel, D. (1995). 'Longitude: The True Story of a Lone Genius'.",
+   "tags": [
+    "history",
+    "navigation",
+    "invention",
+    "longitude",
+    "clocks"
+   ],
+   "script_lines": [
+    "In 1761, a self-taught carpenter claimed an oversized pocket watch could guide a warship across the Atlantic Ocean.",
+    "The British government had offered a twenty thousand pound reward to anyone who could solve the deadly problem of finding longitude at sea.",
+    "Elite astronomers laughed at him, declaring delicate clock gears would fail on rough waves and that only star maps could work.",
+    "John Harrison stubbornly spent over thirty years crafting internal gears out of frictionless tropical wood and temperature-proof metals.",
+    "Doubting officials delayed his trials for decades while favoring complex astronomical calculations.",
+    "But after a sixty-one day voyage to Jamaica, Harrison's watch was off by only five seconds, performing like a modern digital timer against an hourglass.",
+    "And a humble carpenter proved an accurate pocket watch could navigate the entire globe."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1761",
+     "from": "L0",
+     "to": "L2",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE LONGITUDE PRIZE",
+     "from": "L0",
+     "to": "L2",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "5 SECONDS LOST",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "OVER 61 DAYS AT SEA",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
