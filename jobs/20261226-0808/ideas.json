@@ -1,0 +1,169 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Bleached His Hands Before Anyone Believed in Germs",
+   "description": "In 1847, Ignaz Semmelweis discovered that washing hands in chlorinated lime water drastically reduced hospital mortality rates, years before germ theory was accepted. Sources: WHO Historical Archives, CDC History of Hand Hygiene.",
+   "tags": [
+    "history",
+    "science",
+    "medicalhistory",
+    "ignazsemmelweis",
+    "stem"
+   ],
+   "script_lines": [
+    "In 1847, a Hungarian doctor forced his entire medical staff to scrub their hands in harsh chlorine bleach before touching pregnant patients.",
+    "Ignaz Semmelweis noticed women in Ward One were dying at triple the rate of Ward Two, where student doctors weren't coming straight from autopsies.",
+    "Senior physician Dr. Klein mocked the scrub stations, declaring, \"Gentlemen's hands are always clean.\"",
+    "Semmelweis stubbornly stood guard at the washbasin, refusing to let any doctor pass without scrubbing.",
+    "For weeks, doctors complained of raw skin and wasted time while scrubbed hands were ridiculed.",
+    "Then the numbers came in: maternal mortality in Ward One plummeted from eighteen percent down to under two percent.",
+    "The chlorine was destroying invisible pathogens\u2014like scrubbing baked-on grease off a skillet\u2014years before germ theory was officially accepted.",
+    "That is how a stubborn doctor forced his staff to scrub in bleach."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DOCTORS SCRUB IN BLEACH",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "18% TO UNDER 2%",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "MORTALITY PLUMMETED",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "How a Dirty Petri Dish Changed Medicine Forever",
+   "description": "Alexander Fleming's accidental discovery of penicillin in 1928 changed modern medicine after he left Petri dishes unattended before vacation. Sources: Imperial College London Archives, Nobel Prize Historical Records.",
+   "tags": [
+    "history",
+    "science",
+    "penicillin",
+    "alexanderfleming",
+    "medicine"
+   ],
+   "script_lines": [
+    "In 1928, a Scottish researcher left a stack of dirty Petri dishes sitting by an open window and walked out for a two-week vacation.",
+    "Alexander Fleming was trying to isolate dangerous bacteria inside his cluttered London laboratory.",
+    "Upon his return, his assistant pointed at a moldy dish and joked, \"Time to toss out the garbage.\"",
+    "Fleming stared at the ruined sample and quietly replied, \"That's funny.\"",
+    "While the mold spread, every surrounding bacterial colony had dissolved into clear liquid.",
+    "The stray spore had produced Penicillium, completely clearing a zone of lethal bacteria in days.",
+    "The mold acted like a microscopic lawnmower in a weed-choked lawn, yielding an antibiotic that saved over two hundred million lives.",
+    "And it all began because a researcher left dirty dishes by an open window."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1928",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE DIRTY PETRI DISH",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "200 MILLION SAVED",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "ACCIDENTAL DISCOVERY",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Pocket Watch That Outsmarted the Royal Astronomers",
+   "description": "John Harrison spent decades perfecting the H4 marine chronometer to solve the longitude problem, outperforming celestial navigation. Sources: Royal Museums Greenwich, National Maritime Museum Archives.",
+   "tags": [
+    "history",
+    "longitude",
+    "inventions",
+    "johnharrison",
+    "clockwork"
+   ],
+   "script_lines": [
+    "In 1761, a self-taught carpenter handed royal astronomers an oversized pocket watch and claimed it solved ocean navigation.",
+    "John Harrison had spent thirty-one years building a device to calculate longitude and stop catastrophic shipwrecks.",
+    "Astronomer Royal Nevil Maskelyne scoffed at the clock, insisting, \"Only the stars can guide a ship, not gears.\"",
+    "Harrison held up the ticking brass watch and replied, \"My clock does not care about clouds.\"",
+    "During a sixty-one day voyage across the Atlantic, astronomers tracked stars while Harrison\u2019s pocket watch steadily ticked.",
+    "When the ship hit land in Jamaica, Harrison\u2019s timepiece was off by just five seconds\u2014a margin of three miles instead of ninety.",
+    "The bimetallic spring counteracted temperature swings like a thermos bottle, keeping perfect time without starlight.",
+    "And that is how a carpenter solved longitude with an oversized pocket watch."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1761",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE NAVAL CRISIS",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "OFF BY 5 SECONDS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "AFTER 61 DAYS AT SEA",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
