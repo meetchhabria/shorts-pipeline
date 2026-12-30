@@ -1,0 +1,457 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Was Mocked for Washing His Hands",
+   "description": "In 1847, Ignaz Semmelweis discovered that simple hand hygiene could prevent childbed fever at Vienna General Hospital.\n\nSources:\n- Loudon, I. (2000). The Tragedy of Childbed Fever. Oxford University Press.\n- Semmelweis, I. (1861). Etiology, Concept and Prophylaxis of Childbed Fever.",
+   "tags": [
+    "history",
+    "medicine",
+    "science",
+    "short",
+    "semmelweis"
+   ],
+   "script_lines": [
+    "In 1847, a Hungarian doctor forced his entire maternity staff to scrub their hands in harsh lime water before touching a patient.",
+    "Vienna General Hospital had two maternity clinics, but one clinic run by doctors had triple the death rate of the clinic run by midwives.",
+    "Senior physicians scoffed at the obsession, claiming, 'A doctor's hands are clean, and fever comes from bad air!'",
+    "Ignaz Semmelweis stubbornly insisted, 'We are carrying invisible deadly particles from the autopsy room straight to the bedside.'",
+    "Colleagues laughed while time ticked on, complaining that the constant chlorine wash was drying out their skin.",
+    "Then the numbers came in: maternal mortality in the ward plummeted from over eighteen percent down to under two percent.",
+    "Transferring microscopic organic matter was causing the infection, acting like dipping a dirty blade into fresh milk.",
+    "That simple washbasin proved a doctor's own unwashed hands were the real threat."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "VIENNA GENERAL HOSPITAL",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "3X DEATH RATE",
+     "from": "L1",
+     "to": "L2",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DOCTORS VS MIDWIVES",
+     "from": "L1",
+     "to": "L2",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "\"BAD AIR!\"",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE OLD GUARD REJECTS IT",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "DR. SEMMELWEIS",
+     "from": "L3",
+     "to": "L4",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "AUTOPSY TO BEDSIDE",
+     "from": "L3",
+     "to": "L4",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "CHLORINE WASH",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "RESISTANCE FROM STAFF",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "18% DOWN TO 2%",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "MORTALITY PLUMMETS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "GERM PRECURSOR",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "MICROSCOPIC PARTICLES",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "SAVING LIVES",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE POWER OF HYGIENE",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Milkmaid Tale That Created Vaccines",
+   "description": "In 1796, Edward Jenner tested a local rural belief by inoculating a young boy with cowpox to protect against smallpox.\n\nSources:\n- Baxby, D. (1981). Edward Jenner's Smallpox Vaccine. Heinemann.\n- World Health Organization Smallpox Eradication Archives.",
+   "tags": [
+    "history",
+    "vaccine",
+    "science",
+    "short",
+    "jenner"
+   ],
+   "script_lines": [
+    "In 1796, an English doctor scraped fluid from a milkmaid's hand and deliberately scratched it into an eight-year-old boy's arm.",
+    "Dr. Edward Jenner noticed dairy workers rarely suffered from smallpox, so he put the local rural rumor to a decisive test.",
+    "Town critics mocked the experiment, asking, 'Do you intend to turn our children into lowing cattle?'",
+    "Jenner stubbornly replied, 'Nature has provided the shield, if we only have the courage to test it.'",
+    "Weeks later, Jenner inoculated young James with actual smallpox matter, while skeptics waited for a disaster.",
+    "The deadly fever never developed; the boy remained completely healthy despite repeated exposure.",
+    "The mild cowpox virus provoked immune protection over ninety percent effective, like training a watchman with a dummy target.",
+    "That daring scratch created the world's first vaccine, proving an old milkmaid tale could beat a deadly virus."
+   ],
+   "cards": [
+    {
+     "text": "ENGLAND, 1796",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "DR. EDWARD JENNER",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "MILKMAID FOLKLORE",
+     "from": "L1",
+     "to": "L2",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "COWPOX IMMUNITY",
+     "from": "L1",
+     "to": "L2",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "\"TURNING INTO CATTLE?\"",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "MOCKERY FROM CRITICS",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "TESTING THE HYPOTHESIS",
+     "from": "L3",
+     "to": "L4",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "JENNER STANDS FIRM",
+     "from": "L3",
+     "to": "L4",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "THE ULTIMATE RISK",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "EXPOSED TO SMALLPOX",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "NO FEVER",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "COMPLETE PROTECTION",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "90%+ EFFICIENCY",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "IMMUNE TRAINING",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "FIRST VACCINE",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "MILKMAID TALE SAVES LIVES",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "History's First Clinical Trial at Sea",
+   "description": "In 1747, James Lind ran the first controlled clinical trial aboard HMS Salisbury to find a cure for scurvy.\n\nSources:\n- Lind, J. (1753). A Treatise of the Scurvy.\n- Thomas, D. P. (1997). Sailors, scurvy and science. Journal of the Royal Society of Medicine.",
+   "tags": [
+    "history",
+    "scurvy",
+    "science",
+    "navy",
+    "short"
+   ],
+   "script_lines": [
+    "In 1747, a Scottish naval surgeon divided twelve sick sailors into six pairs, forcing each pair to drink a completely different daily mixture.",
+    "Aboard HMS Salisbury, scurvy was debilitating the crew, and nobody knew which sea remedy actually worked.",
+    "The ship's officers scoffed at the citrus test, saying, 'Vinegar and acid elixirs are true medicine, not costly fruit!'",
+    "James Lind stubbornly insisted, 'Only a direct side-by-side trial will show which potion holds the truth.'",
+    "For days, men drinking sulfuric acid, vinegar, and seawater grew steadily weaker, while critics felt proven right.",
+    "Then, in just six days, the single pair given two oranges and a lemon recovered and returned to duty.",
+    "Vitamin C was vital for collagen assembly, acting like the mortar holding together a brick wall.",
+    "Lind's controlled experiment established modern clinical trials, proving two simple lemons could save a fleet."
+   ],
+   "cards": [
+    {
+     "text": "AT SEA, 1747",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "HMS SALISBURY",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "SCURVY OUTBREAK",
+     "from": "L1",
+     "to": "L2",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "SEARCHING FOR A CURE",
+     "from": "L1",
+     "to": "L2",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "\"FRUIT IS NOT MEDICINE!\"",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "OFFICERS DOUBT LIND",
+     "from": "L2",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "DR. JAMES LIND",
+     "from": "L3",
+     "to": "L4",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "FIRST CONTROLLED TRIAL",
+     "from": "L3",
+     "to": "L4",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "ACID & SEAWATER FAILS",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "PATIENTS WORSEN",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "RECOVERED IN 6 DAYS",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CITRUS PAIR CURED",
+     "from": "L5",
+     "to": "L6",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "VITAMIN C",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "COLLAGEN MORTAR",
+     "from": "L6",
+     "to": "L7",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "CLINICAL TRIALS BORN",
+     "from": "L7",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "LEMONS SAVE THE FLEET",
+     "from": "L7",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
