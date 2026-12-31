@@ -1,0 +1,214 @@
+{
+ "options": [
+  {
+   "title": "The Doctor Who Was Mocked For Washing His Hands",
+   "description": "In 1847, Ignaz Semmelweis discovered that washing hands in chlorine reduced maternity ward deaths dramatically. Sources: CDC History of Hand Hygiene; Royal College of Physicians.",
+   "tags": [
+    "history",
+    "science",
+    "medicalhistory",
+    "shorts",
+    "revolution"
+   ],
+   "script_lines": [
+    "In 1847, a doctor forced his surgical staff to scrub their hands in harsh chlorine, turning his clinic into a smelling nightmare before touching a single patient.",
+    "Ignaz Semmelweis noticed mothers in Clinic One died at five times the rate of Clinic Two, right down the hallway.",
+    "His chief supervisor scoffed, declaring, \"You cannot fight bad air with soap and bucket!\"",
+    "Semmelweis held his ground, insisting doctors carried microscopic cadaver particles straight from autopsy rooms into delivery wards.",
+    "Staff complained of chemical burns, yet within weeks, mortality in Clinic One plunged by eighty-two percent.",
+    "The chlorinated lime dissolved organic matter, scrubbing away bacteria like a blast furnace cleaning dirty iron long before germ theory existed.",
+    "And it all began when one stubborn doctor forced his staff to scrub their hands in harsh chlorine."
+   ],
+   "cards": [
+    {
+     "text": "VIENNA, 1847",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CHLORINE HAND SCRUBBING",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "5X DEATH RATE DIFFERENCE",
+     "from": "L1",
+     "to": "L3",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CLINIC ONE VS CLINIC TWO",
+     "from": "L1",
+     "to": "L3",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "82% DROP IN MORTALITY",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "BEFORE GERM THEORY",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Doctor Who Fed Meat Through a Hole in a Stomach",
+   "description": "In 1822, Dr. William Beaumont studied human digestion through a permanent gastric fistula on Alexis St. Martin. Sources: U.S. National Library of Medicine; Smithsonian Magazine.",
+   "tags": [
+    "history",
+    "science",
+    "biology",
+    "medicalhistory",
+    "shorts"
+   ],
+   "script_lines": [
+    "In 1822, an army surgeon began dangling raw meat into a living man's stomach through an open hole on a silk string.",
+    "Dr. William Beaumont saved a fur trapper from a shotgun wound, but the belly healed leaving a permanent open window to his gut.",
+    "Rival doctors mocked the project, saying, \"You are fishing in a man's belly for warm water and vinegar!\"",
+    "Beaumont held his ground, determined to prove human digestion was a chemical reaction rather than a simple mechanical grinder.",
+    "For nine years he lowered food inside, pulling it out every hour to witness gastric juices dissolving meat in real time.",
+    "He extracted pure hydrochloric acid, measuring stomach temperatures near thirty-seven degrees Celsius\u2014operating like a miniature industrial chemical plant.",
+    "And that is how science discovered how we digest food, by dangling meat into a living stomach on a silk string."
+   ],
+   "cards": [
+    {
+     "text": "MACKINAC ISLAND, 1822",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE GASTRIC HOLE EXPERIMENT",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "9 YEARS OF TESTING",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "INSIDE HUMAN DIGESTION",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "HYDROCHLORIC ACID",
+     "from": "L5",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "37 DEGREES CELSIUS",
+     "from": "L5",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  },
+  {
+   "title": "The Carpenter Who Outsmarted Royal Astronomers",
+   "description": "John Harrison solved the famous longitude problem using his sea clock H4, beating celestial calculations. Sources: National Maritime Museum, Greenwich; Board of Longitude Records.",
+   "tags": [
+    "history",
+    "navigation",
+    "invention",
+    "shorts",
+    "clockmaking"
+   ],
+   "script_lines": [
+    "In 1761, a self-taught carpenter walked into Britain's Royal Observatory carrying a pocket watch that threatened to render every astronomer obsolete.",
+    "John Harrison had spent decades trying to solve the dangerous longitude problem, which left ships blind at sea.",
+    "Astronomer Royal Nevil Maskelyne mocked his life's work, declaring, \"No mechanical toy will ever replace the geometry of the stars!\"",
+    "Harrison stubbornly maintained that brass gears and diamond bearings could keep true time through any hurricane.",
+    "On an eighty-one-day voyage across the Atlantic, Harrison\u2019s chronometer lost just five seconds, beating astronomical calculations ten times over.",
+    "His bimetallic strip compensated for heat and cold, acting like a tiny internal thermostat that kept balance wheels beating steady.",
+    "It revolutionized global navigation forever, all because a carpenter trusted his pocket watch over the stars."
+   ],
+   "cards": [
+    {
+     "text": "LONDON, 1761",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "THE LONGITUDE PROBLEM",
+     "from": "L0",
+     "to": "L1",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "81-DAY OCEAN TRIAL",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "LOST ONLY 5 SECONDS",
+     "from": "L4",
+     "to": "L5",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    },
+    {
+     "text": "10X MORE ACCURATE",
+     "from": "L5",
+     "to": "end",
+     "y": 0.15,
+     "size": 100,
+     "color": "#ffd400"
+    },
+    {
+     "text": "CARPENTER VS ASTRONOMERS",
+     "from": "L5",
+     "to": "end",
+     "y": 0.21,
+     "size": 52,
+     "color": "#ffffff"
+    }
+   ]
+  }
+ ]
+}
